@@ -1,5 +1,5 @@
 #### [Sprint 1]()
-[Equipes]() 
+Equipes:
  - [:scroll: Equipe Felipe - Lorrany]()
  - [:scroll: Equipe Bruno - Eugênio]()
  - [:scroll: Equipe Julio - Lucas]()
