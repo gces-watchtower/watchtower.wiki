@@ -16,7 +16,6 @@ Na issue, um dos *maintainers* relatou sobre como possa ser alterado, dizendo qu
 <div align="center">
 <img src="https://image.prntscr.com/image/sv3OqFHgRy_fv4dhhLVbcg.png" alt="maintainer" />
   <br />
-<sub>Como pode ser visto, o texto parece muito condensado e pouco informativo. </sub>
 </div>
 
 <br>
