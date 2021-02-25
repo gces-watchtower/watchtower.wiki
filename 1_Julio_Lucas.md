@@ -19,3 +19,5 @@ Na issue, um dos *maintainers* relatou sobre como possa ser alterado, dizendo qu
 </div>
 
 <br>
+
+Portanto, talvez possam ter sido uma futura implementação, visto que apenas implementaram em hardcoded apenas um timeout de 1 minuto, não se tornando genérico ou aberto para configurações dos usuários.
