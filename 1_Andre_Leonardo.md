@@ -15,4 +15,4 @@ A issue [#521 too many network aliases when recreating the container](https://gi
 
 ## Conclusão
 
-Para resolução desta issue é necessário acrentar a rotina de criação de container uma função para remover o network name do container antigo, após ele ser recriado. 
+Para resolução desta issue é necessário acrescentar a rotina de criação de container uma função para remover o network name do container antigo, após ele ser recriado.
