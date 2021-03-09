@@ -40,3 +40,7 @@ A nossa adaptação adicionou nosso container de testes, além de utilizar as la
   <br />
 <sub>Nossa adaptação do docker-compose. </sub>
 </div>
+
+## Replanejamento da Sprint
+
+Por conta da dificuldade em entendermos a primeira issue que haviamos pego, resolvemos escolher outra issue que acreditamos que seria mais fácil por ser apenas no repositório do watchtower, já que o processo de enteder o código de dois projetos diferentes (shoutrrr/watchtower), assim para essa sprint decidimos que iremos resolver a issue de label (https://github.com/containrrr/watchtower/issues/842). 
