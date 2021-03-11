@@ -17,3 +17,5 @@ A issue [#521 too many network aliases when recreating the container](https://gi
 
 ## Conclusão
 Ainda estamos tentando avançar com a atividade, porém não obtivemos sucesso ainda.
+
+**Motivação**: Mesmo que seja uma atividade de baixo nível, há uma grande complicação com a documentação, dificultando o aprendizado com as regras de negócios, não havendo segurança com as possíveis alterações.
