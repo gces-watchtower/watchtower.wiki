@@ -18,12 +18,7 @@ A issue [#521 too many network aliases when recreating the container](https://gi
 
 ## Conclusão
 
-<p align="justify">Observamos que o container não faz o apontamento para um alias específico, criando sempre um novo. É mapeado os fluxos de execução do container em arquivos de formato json. Mas uma possível solução seria o apontamento para um alias fixo, para que sempre seja feito a atualização de apenas um e assim mantendo somente este.
+<p align="justify"> A principio este bug não está mais sendo reproduzido, porém, para de fato não haver mais a ocorrência decidimos settar uma network fixa através do arquivo do docker-compose do repositório do watchtower e portanto apontando sempre pra esta mesma network, evitando a repetição de varias flags, apontando apenas para a que é fixa e também a do container.
 
 <div align="center">
-<img src="https://imgur.com/82ZQFFZ.png" alt="print" />
-</div>
-
-Ainda estamos tentando avançar com a atividade, porém não obtivemos sucesso ainda.
-
-<p align="justify"><strong>Motivação</strong>: Mesmo que seja uma atividade de baixo nível, há uma grande complicação com a documentação, dificultando o aprendizado com as regras de negócios, não havendo segurança com as possíveis alterações.
+<img src="https://i.imgur.com/Mpc6dyG.png" alt="print" />
