@@ -18,7 +18,7 @@ A issue [#521 too many network aliases when recreating the container](https://gi
 
 ## Conclusão
 
-<p align="justify"> A principio este bug não está mais sendo reproduzido, porém, para de fato não haver mais a ocorrência decidimos settar uma network fixa através do arquivo do docker-compose do repositório do watchtower e portanto apontando sempre pra esta mesma network, evitando a repetição de varias flags, apontando apenas para a que é fixa e também a do container.
+<p align="justify"> Decidimos settar uma network fixo através do arquivo do docker-compose do repositório do watchtower e portanto apontando sempre pra esta mesma network, evitando a repetição de varias flags, apontando apenas para a que é fixa e também a do container.
 
 <div align="center">
 <img src="https://i.imgur.com/Mpc6dyG.png" alt="print" />
