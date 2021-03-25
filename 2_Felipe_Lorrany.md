@@ -5,42 +5,28 @@
 
 <br>
 
-# eMails Notifications : add color and some formating
+# Poll Time via Label #842
 
-## Continuação
+## Mudanças realizadas
 
-Após a sprint passada, continuamos tentando resolver a [#815 eMails Notifications : add color and some formating](https://github.com/containrrr/watchtower/issues/815), que consistia em realizar uma revisão na forma como os emails de notificação do [_Watchtower_](https://github.com/containrrr/watchtower) eram formatados. Decidimos entender um pouco mais sobre a issue perguntando para um dos _maintainers_ da comunidade sobre as nossas suspeitas em relação ao problema ser relacionado ao _shoutrrr_.
-
+Na sprint dos devido ao problemas relacionados a issue passada decidimos trocar de issue para tentarmos resolver a issue #842, iniciamos alterações no código crinda uma flag chamada poll time, essa flag será responsável por definir a várivel de ambiente "WATCHTOWER_POLL_TIME", que irá dizer aos containers que tiverem a label com.centurylinklabs.watchtower.poll_time, qual o intervalo de pulls que aquele container deve fazer. O código básico é o abaixo. Além disse é necessário declarar o valor default da flag, que é 24h.
+ 
 <div align="center">
-<img src="https://i.imgur.com/wWIYaOm.png" alt="issue" />
+<img src="https://imgur.com/tldG43D" alt="issue" /> 
   <br />
-<sub>Nosso diálogo com o mantenedor. </sub>
+<sub>Código de criação da flag </sub>
 </div>
 
-A resposta nos fez perceber que, sim, os emails de notificação funcionam baseados no shoutrrr. Mas que não existiam limitações relacionadas ao formato HTML, mas que faltava um template no watchtower para enviar emails nesse formato. Após isso, tivemos alguns imprevistos.
+Além disso devido a dificuldade de entender bem o código do repositório e a falta de conhecimento em go, não conseguimos entender bem a complexidade da issue o que nos levou a ir para um caminho que não era muito produtivo. Sendo assim entramos em contato com o nosso mentor (Victor Moura) e ele nos falou um caminho melhor para a resolução do problema, e além disso nos explicou que a complexidade da issue era maior que o que acreditavamos ser, porém ela é uma issue que pode ser resolvida.
 
-## Container Watchtower
+A imagem abaixo apesar de não estar muito legível, temos uma breve explicação do problema que iremos enfrentar na implementação dessa issue, atualmente no watchtowe já existe uma flag chamada --interval que faz com que seja possóvel alterar o tempo defalut dos pulls (5 min), para qualquer outro tempo, porém essa mudança vale para todos os containers monitorados pelo watchtower, aqui como queremos que cada container tenha um tempo de pull, teremos que fazer uma lista dos containers em execução e aplicar uma chamada do Cron olhando o parametro setado pela flag --poll-time e dai chamarmos a função para cada componente da lista, além disso precisamos testar e documentar todas as aterações já que essa issue é de criação de feature.
 
-Ao executar o container do Watchtower, utilizando como base, a imagem buildada a partir dos arquivos locais da nossa branch, encontramos um comportamento indesejado. O Watchtower, além de atualizar as imagens dos outros containers, também atualizava a própria imagem, buscando a mais atual no _registry_ do dockerhub, sobrescrevendo a imagem gerada pelos arquivos locais. Neste momento, buscamos ajuda do nosso mentor [@victorcmoura](https://github.com/victorcmoura).
+Para conseguirmos implementar essa feature precisamos entender bem os comandos de Pre-Run, Run, Build Filter, e como funcina a criação de labels/uso das labels do docker dentro do código do watchtower, a issue já está em andamento e o ideal é que um pr seja aberto o quanto antes para que possamos receber o feedback dos mantenedores, porém devido a complexidade ainda estou estudando e tentando formas de implementação.
 
-Com algumas instruções do nosso mentor, e com base no TCC previamente desenvolvido pelo mesmo, conseguimos desenvolver um docker-compose que facilitava a utilização do container do Watchtower, e do container de testes.
-
-<div align="center">
-<img src="https://i.imgur.com/BkbhoLX.png" alt="issue" />
-  <br />
-<sub>Docker-compose utilizado no TCC do Victor Moura. </sub>
-</div>
-
-<br>
-
-A nossa adaptação adicionou nosso container de testes, além de utilizar as labels para fazer com que apenas o container sdi fosse monitorado pelo Watchtower.
+Além disso uma coisa que dificulta um pouco o melhor entendimento do código é a dificuldade de testar as alterações feitas já que a forma de debug que está sendo utilizada é printando os valores de váriaveis e retornos de funções, e sempre que fazemos alguma alteração no código é necessário ou buildar e rodar novamente a imagem do watchtower baseda nas nossas alterações locais, ou rebuildar o projeto em go e rodá-lo fora do container.
 
 <div align="center">
-<img src="https://i.imgur.com/yKsYuHu.png" alt="issue" />
+<img src="https://imgur.com/FTU8nU6" alt="issue" /> 
   <br />
-<sub>Nossa adaptação do docker-compose. </sub>
+<sub>Explicação do fluxo do problema </sub>
 </div>
-
-## Replanejamento da Sprint
-
-Por conta da dificuldade em entendermos a primeira issue que haviamos pego, resolvemos escolher outra issue que acreditamos que seria mais fácil por ser apenas no repositório do watchtower, já que o processo de enteder o código de dois projetos diferentes (shoutrrr/watchtower), assim para essa sprint decidimos que iremos resolver a issue de label (https://github.com/containrrr/watchtower/issues/842). 
