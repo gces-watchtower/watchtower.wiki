@@ -26,7 +26,7 @@ Para conseguirmos implementar essa feature precisamos entender bem os comandos d
 Além disso uma coisa que dificulta um pouco o melhor entendimento do código é a dificuldade de testar as alterações feitas já que a forma de debug que está sendo utilizada é printando os valores de váriaveis e retornos de funções, e sempre que fazemos alguma alteração no código é necessário ou buildar e rodar novamente a imagem do watchtower baseda nas nossas alterações locais, ou rebuildar o projeto em go e rodá-lo fora do container.
 
 <div align="center">
-<img src="https://imgur.com/FTU8nU6" alt="issue" /> 
+<img src="https://imgur.com/a/vWd5mgx" alt="issue" /> 
   <br />
 <sub>Explicação do fluxo do problema </sub>
 </div>
