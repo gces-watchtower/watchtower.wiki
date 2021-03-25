@@ -21,6 +21,6 @@ Equipes:
 Equipes:
 
 - [:scroll: Equipe Felipe - Lorrany](https://github.com/gces-watchtower/watchtower/wiki/2_Felipe_Lorrany)
-- [:scroll: Equipe Bruno - Eugênio](https://github.com/gces-watchtower/watchtower/wiki/2_Bruno_Eug%C3%AAnio)
+- [:scroll: Equipe Bruno - Eugênio](https://github.com/gces-watchtower/watchtower/wiki/3_Bruno_Eug%C3%AAnio)
 - [:scroll: Equipe Julio - Lucas](https://github.com/gces-watchtower/watchtower/wiki/2_Julio_Lucas)
 - [:scroll: Equipe Andre - Leonardo](https://github.com/gces-watchtower/watchtower/wiki/2_Andre_Leonardo)
