@@ -24,3 +24,7 @@ func FilterByPollTime(polls []int, baseFilter t.Filter) t.Filter {
 
 Além disso a flag foi testada e retorna o valor esperado. Não consegui fazer grandes evoluções devido há alguns problemas pessoais porém sigo trabalhando, vou me reunir com o Victor Moura pra validar se  meu filtro faz sentido e pra tirar dúvidas sobre a possível implementação da lista de execuções via Cron utilizando o filtro do poll time, acredito que essa é a parte mais difícil da issue e eu ainda não compreendi muito bem o código da função que chama as crons e como os filtros são utilizados nessa função em específico.
 
+# Refatoração
+
+Uma possível refatoração para o código do watchtower seria criar uma função que faz o tratamento da flag enable, atualmente esse trecho de código é feito na função PreRun.
+
