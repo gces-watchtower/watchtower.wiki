@@ -19,6 +19,7 @@ Antes da alteração:
 
 ## Solução
 Como proposta de ajuste foi decidido que deveria ser separado em mais de um arquivo a fim de facilitar a vizualização do log de cada container.
+A fim de facilitar a execução dos containers também foi criando um makefile para simplificar a execução
 
 <div align="center">
 <img src="https://i.imgur.com/E8nqnHD.png" alt="print" />
