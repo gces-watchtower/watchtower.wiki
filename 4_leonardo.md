@@ -12,12 +12,14 @@
 
 Antes da alteração:
 <div align="center">
-<img src="https://i.imgur.com/FNTynwY.png" alt="print" />
-
+  <img src="https://i.imgur.com/FNTynwY.png" alt="print" />
+</div>
 <div align="center">
-<img src="https://i.imgur.com/lVGv6xF.png" alt="print" />
+  <img src="https://i.imgur.com/lVGv6xF.png" alt="print" />
+</div>
 
 ## Solução
+
 Como proposta de ajuste foi decidido que deveria ser separado em mais de um arquivo a fim de facilitar a vizualização do log de cada container.
 A fim de facilitar a execução dos containers também foi criando um makefile para simplificar a execução.
 
