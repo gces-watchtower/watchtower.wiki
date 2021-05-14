@@ -1,0 +1,1 @@
+Nessa sprint eu foquei em entregaro trabalho individual e em outras matérias, não fiz nenhuma contribuição.
