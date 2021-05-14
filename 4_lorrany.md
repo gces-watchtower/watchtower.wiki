@@ -1,0 +1,1 @@
+Nessa sprint eu escrevi um filtro para a flag --poll-time, o filtro tem o objetivo de filtrar os containers com esta flag. 
