@@ -1,0 +1,1 @@
+Foquei na entrega do trabalho individual e nas entregas de outras máterias sendo assim não fiz nenhuma contribuição.
