@@ -37,3 +37,12 @@ Equipes:
 - [:scroll: Leonardo](https://github.com/gces-watchtower/watchtower/wiki/4_leonardo)
 - [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/4_lorrany)
 - [:scroll: Lucas](https://github.com/gces-watchtower/watchtower/wiki/4_lucas)
+
+
+#### [Sprint 5](https://github.com/gces-watchtower/watchtower/wiki/Sprint-5)
+
+- [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
+- [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
+- [:scroll: Leonardo](https://github.com/gces-watchtower/watchtower/wiki/4_leonardo)
+- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/4_lorrany)
+- [:scroll: Lucas](https://github.com/gces-watchtower/watchtower/wiki/4_lucas)
