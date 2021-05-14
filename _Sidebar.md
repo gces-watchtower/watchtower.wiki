@@ -44,10 +44,10 @@ Equipes:
 - [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
 - [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
 - [:scroll: Leonardo](https://github.com/gces-watchtower/watchtower/wiki/4_leonardo)
-- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/4_lorrany)
+- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/5_lorrany)
 - [:scroll: Lucas](https://github.com/gces-watchtower/watchtower/wiki/4_lucas)
 
-#### [Sprint 6](https://github.com/gces-watchtower/watchtower/wiki/Sprint-5)
+#### [Sprint 6](https://github.com/gces-watchtower/watchtower/wiki/Sprint-6)
 
 - [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
 - [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
@@ -60,5 +60,5 @@ Equipes:
 - [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
 - [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
 - [:scroll: Leonardo](https://github.com/gces-watchtower/watchtower/wiki/4_leonardo)
-- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/4_lorrany)
+- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/_lorrany)
 - [:scroll: Lucas](https://github.com/gces-watchtower/watchtower/wiki/4_lucas)
