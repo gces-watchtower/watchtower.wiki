@@ -1,0 +1,1 @@
+Nessa sprint eu removi o código de filtro de poll time que eu havia criado e refatorei os trechos de código afetados pelo filtro, além disso escrevi os testes para a flag que criei e documentei a flag. Infelizmente não consegui implementar toda a feature da issue.
