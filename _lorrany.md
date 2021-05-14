@@ -1,0 +1,1 @@
+Nessa sprint eu escrevi os testes para a flag que criei, os commits do meu trabalho estão na branch poll-time, como não consegui desenvolver a feature por completo não foi aberto um pr.
