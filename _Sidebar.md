@@ -49,13 +49,13 @@ Equipes:
 
 #### [Sprint 6](https://github.com/gces-watchtower/watchtower/wiki/Sprint-6)
 
-- [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
-- [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
-- [:scroll: Leonardo](https://github.com/gces-watchtower/watchtower/wiki/4_leonardo)
-- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/4_lorrany)
-- [:scroll: Lucas](https://github.com/gces-watchtower/watchtower/wiki/4_lucas)
+- [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/6_Bruno_Eug%C3%AAnio)
+- [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/6_Bruno_Eug%C3%AAnio)
+- [:scroll: Leonardo](https://github.com/gces-watchtower/watchtower/wiki/6_leonardo)
+- [:scroll: Lorrany](https://github.com/gces-watchtower/watchtower/wiki/6_lorrany)
+- [:scroll: Lucas](https://github.com/gces-watchtower/watchtower/wiki/6_lucas)
 
-#### [Sprint de Dívidas Técnicas](https://github.com/gces-watchtower/watchtower/wiki/Sprint-5)
+#### [Sprint de Dívidas Técnicas](https://github.com/gces-watchtower/watchtower/wiki/Sprint-d)
 
 - [:scroll: Bruno](https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
 - [:scroll: Eugênio](https://github.com/gces-watchtower/watchtower/wiki/https://github.com/gces-watchtower/watchtower/wiki/4_Bruno_Eug%C3%AAnio)
