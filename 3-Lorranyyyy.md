@@ -1,0 +1,3 @@
+# Criação flag poll-time
+
+Iniciamos alterações no código criando uma flag chamada poll time, essa flag será responsável por definir a várivel de ambiente "WATCHTOWER_POLL_TIME", que irá dizer aos containers que tiverem a label com.centurylinklabs.watchtower.poll_time, qual o intervalo de pulls que aquele container deve fazer. O código básico é o abaixo. Além disse é necessário declarar o valor default da flag, que é 24h.
