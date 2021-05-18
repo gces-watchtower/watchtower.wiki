@@ -6,6 +6,10 @@
 
 # Excesso de aliases recriando container
 
+## Branch de desenvolvimento
+
+[network-aliase](https://github.com/gces-watchtower/watchtower/tree/network-aliase)
+
 ## Definição da Issue
 
 A issue [#521 too many network aliases when recreating the container](https://github.com/containrrr/watchtower/issues/521) faz o apontamento para o excesso de network aliases que são mantidos pelo docker service no momento de recriação dos containers. Este problema é particularmente indesejado devido a inutilidade destes aliases e ao acumulo de informação sem funcionalidade.
