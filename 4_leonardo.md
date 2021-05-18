@@ -6,6 +6,10 @@
 
 # Refatoração do compose file
 
+## Branch de desenvolvimento
+
+[refactoring-task](https://github.com/gces-watchtower/watchtower/tree/refactoring-task)
+
 ## Definição
 
 <p align="justify"> A principio observa-se que o arquivo docker-compose.yml havia mais de um container sendo criado, portanto havendo uma quantidade elevada de informações, fazendo com que tornasse dificil o acompanhamento dos logs de cada um dos containers.
